@@ -59,7 +59,7 @@ benchmark = [
 # Serving open-weights models (policy, simulated user, judge) with vLLM on GPUs.
 # Kept apart from [online]: the evaluation itself only talks to OpenAI-compatible URLs.
 online-serve = [
-    "vllm==0.23.0",
+    "vllm==0.32.0",
 ]
 # Frozen-weight in-context learning baseline (ambigui/icl). Exact versions of every transitive
 # package: requirements/icl.lock. Same browser stack as [online]. transformers, tokenizers and
@@ -81,7 +81,7 @@ icl = [
 ]
 # Serving the frozen ICL policy with vLLM on a GPU: vLLM 0.23.0, the version of the reported runs.
 icl-serve = [
-    "vllm==0.23.0",
+    "vllm==0.32.0",
 ]
 
 [tool.setuptools.packages.find]
